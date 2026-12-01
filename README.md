@@ -10,14 +10,14 @@ I enjoy working across the stack, from understanding user requirements and desig
 
 ## What I've worked on
 
-**Adaptive Automotive Quoting — [LxL Performance](https://lxlperformance.com/?ref=github)**  
-Designed and developed a full-stack automotive website featuring an AI-assisted quoting experience. The application extracts structured vehicle information from natural-language input, uses a state machine to adapt its interface, and integrates payment processing and CRM workflows.
+**[Adaptive Automotive Quoting (Demo)](https://github.com/DinhJDev/adaptive-quote)**  
+Designed and developed a full-stack automotive website for [LxL Performance](https://lxlperformance.com/?ref=github) featuring an AI-assisted quoting experience. The application extracts structured vehicle information from natural-language input, uses a state machine to adapt its interface, and integrates payment processing and CRM workflows.
 
 **Enterprise Healthcare Software & Conversational AI — Cigna**  
 Developed and supported Java/Spring Boot authentication APIs, enterprise integrations, and conversational AI voice systems serving thousands of monthly provider and patient interactions.
 
-**Yokai — In Development**  
-Currently developing Yokai, a local-first, model-agnostic AI coworker. The project is in active development, with its source repository currently private.
+**[Yokai](https://github.com/useyokai/yokai)**  
+Currently developing Yokai, a local-first, model-agnostic AI coworker built with Tauri v2, Rust, and Svelte for lightweight performance. The project is in active development, with a public open-source repository.
 
 ## Technologies
 
